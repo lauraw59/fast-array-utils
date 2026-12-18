@@ -1,0 +1,8 @@
+# lauraw59 local ignores (5ac20e)
+node_modules/
+dist/
+*.tsbuildinfo
+.turbo/
+.env.local
+coverage/
+*.log
